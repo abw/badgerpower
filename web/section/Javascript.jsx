@@ -37,7 +37,7 @@ const Javascript = () =>
     <h2 className="mar-b-1">Back End</h2>
     <div className="small fgc-50">Javascript for Node.js on the Server</div>
     <Tiles gap="4" minWidth="256px" className="mar-v-6">
-      <CardLink href="/badger-js/" Picture={BadgerJS}/>
+      <CardLink href="/badger-js/" Picture={BadgerJS} ts/>
       <CardLink href="/badger-database-js/" Picture={BadgerDatabase}/>
       <CardLink href="/badger-filesystem-js/" Picture={BadgerFilesystem} ts/>
     </Tiles>
