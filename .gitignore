@@ -6,6 +6,9 @@
 /etc/httpd.conf
 /etc/vhost.conf
 
+# Local development certificates
+/etc/*.pem
+
 # Logs
 logs
 *.log

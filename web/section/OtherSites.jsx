@@ -7,7 +7,7 @@ const OtherSites = () =>
       <h1 className="font-mono x3">Other Sites</h1>
     </div>
     <p>
-      Some of the non-commerical web sites I&apos;ve built Just For Fun&trade;
+      Some of the non-commercial web sites I&apos;ve built Just For Fun&trade;
     </p>
     <Link
       url="/spinal-tapsum/"

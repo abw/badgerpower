@@ -1,6 +1,6 @@
 domain: badgerpower.local.wardley.org
 
 ssl:
-  cert:     etc/badgerpower.local.wardley.org.crt
-  key:      etc/badgerpower.local.wardley.org.key
+  cert:     etc/badgerpower.local.wardley.org.pem
+  key:      etc/badgerpower.local.wardley.org-key.pem
   options:  etc/ssl_options.conf

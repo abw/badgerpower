@@ -7,7 +7,7 @@ const ProWork = () =>
       <h1 className="font-mono x3">Professional Work</h1>
     </div>
     <p>
-      Some of the badger-powered commerical web sites I&apos;ve built in my
+      Some of the badger-powered commercial web sites I&apos;ve built in my
       professional capacity as a web designer, developer and systems architect.
     </p>
     <Link

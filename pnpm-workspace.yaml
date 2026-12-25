@@ -1,3 +1,7 @@
 allowBuilds:
   '@parcel/watcher': true
   esbuild: true
+# pnpm won't install a package that has only just been published.  Trust my own
+# so that the site can be updated straight after a release.
+minimumReleaseAgeExclude:
+  - '@abw/*'

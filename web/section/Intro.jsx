@@ -18,8 +18,8 @@ const Intro = () =>
           I wrote it for me to help me get my job done.
         </p>
         <p className="large">
-          It&apos;s free sofware
-          in <strike>both</strike> all three senses: <i>free beer</i>,{' '}
+          It&apos;s free software
+          in <s>both</s> all three senses: <i>free beer</i>,{' '}
           <i>free speech</i> and <i>free weekend</i>. You don&apos;t have
           to pay anything to use it (that&apos;s the <i>free beer</i> part).
           You can do what you like with it within reason (that&apos;s the{' '}

@@ -17,7 +17,6 @@ import NightAndDay      from '@/svg/night-and-day.svg?react'
 import ReactSometimes   from '@/svg/react-sometimes.svg?react'
 import CardLink         from '@/site/CardLink.jsx'
 import MiniCardLink     from '@/site/MiniCardLink.jsx'
-// import Link             from '@/site/Link.jsx'
 import { Tiles }        from '@abw/badger-react-ui'
 
 const Javascript = () =>
@@ -28,17 +27,17 @@ const Javascript = () =>
     <h2 className="mar-b-1">Front End</h2>
     <div className="small fgc-50">Javascript and React for the Browser</div>
     <Tiles gap="4" minWidth="256px" className="mar-v-6">
-      <CardLink href="/badger-react-ui/" Picture={BadgerReactUI}/>
-      <CardLink href="/badger-form/" Picture={BadgerForm}/>
+      <CardLink href="/badger-react-ui/" Picture={BadgerReactUI} ts/>
+      <CardLink href="/badger-form/" Picture={BadgerForm} ts/>
       <CardLink href="/badger-icon/" Picture={BadgerIcon} ts/>
-      <CardLink href="/badger-website/" Picture={BadgerWebsite}/>
+      <CardLink href="/badger-website/" Picture={BadgerWebsite} ts/>
     </Tiles>
 
     <h2 className="mar-b-1">Back End</h2>
     <div className="small fgc-50">Javascript for Node.js on the Server</div>
     <Tiles gap="4" minWidth="256px" className="mar-v-6">
       <CardLink href="/badger-js/" Picture={BadgerJS} ts/>
-      <CardLink href="/badger-database-js/" Picture={BadgerDatabase}/>
+      <CardLink href="/badger-database-js/" Picture={BadgerDatabase} ts/>
       <CardLink href="/badger-filesystem-js/" Picture={BadgerFilesystem} ts/>
     </Tiles>
 

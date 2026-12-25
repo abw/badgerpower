@@ -25,8 +25,6 @@ body {
   --footer-back: var(--grey-50);
   --card-back: var(--grey-90);
   --card-hover: var(--grey-95);
-  --badger-color-1: hsl(211, 100%, 64%);
-  --badger-color-2: hsl(267, 99%, 60%);
   --badger-color-1: var(--blue-60);
   --badger-color-2: var(--violet-50);
   --version-color: var(--grey-40);
@@ -93,29 +91,26 @@ body {
   background: linear-gradient(165deg, var(--hero-background-1) 0%, var(--hero-background-2) 100%);
 }
 
-.has-svgs svg {
-}
-
 .card {
   --stop-1: var(--badger-color-1);
   --stop-2: var(--badger-color-2);
   --hover: var(--brand-40);
+
+  background-color: var(--card-back);
+  transition: background-color 0.3s;
+  position: relative;
+
   .stop1 {
     stop-color: var(--stop-1);
   }
   .stop2 {
     stop-color: var(--stop-2);
   }
-
-  background-color: var(--card-back);
-  transition: background-color 0.3s;
-  position: relative;
   path.name, path.badger {
     transition: fill 0.3s;
     fill: var(--blue-40);
   }
   &.ts {
-    // border: 1px solid red;
     path.name, path.badger {
       fill: url(#Gradient);
     }

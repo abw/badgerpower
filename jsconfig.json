@@ -1,14 +1,13 @@
 {
-  "exclude": ["modules"],
+  "exclude": ["modules", "html"],
   "compilerOptions": {
     "baseUrl": ".",
     "paths": {
       "@/config/*": ["./config/*"],
-      "@/src/*":    ["./web/src/*"],
       "@/site/*":   ["./web/site/*"],
       "@/section/*":["./web/section/*"],
       "@/svg/*":    ["./web/svg/*"],
-      "@/styles/*": ["./styles/*"],
+      "@/styles/*": ["./styles/*"]
     }
   }
 }

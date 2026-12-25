@@ -31,8 +31,5 @@ options:
         title:  development
         value:  development
       -
-        title:  staging
-        value:  staging
-      -
         title:  production
         value:  production
