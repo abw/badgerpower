@@ -32,9 +32,9 @@
     "dotenv": "^18.0.10",
     "eslint": "^10.17.0",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "nunjucks": "^3.2.4",
-    "sass": "=1.78.0",
+    "sass": "=2.3.0",
     "vite": "^8.4.6",
     "vite-plugin-svgr": "^5.2.0"
   }
